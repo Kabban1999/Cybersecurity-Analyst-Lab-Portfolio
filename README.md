@@ -10,19 +10,19 @@ This repository demonstrates cybersecurity analyst skills across host hardening,
 
 | Module | Project | Analyst Outcome |
 | --- | --- | --- |
-| M01 | ACLs and host-based firewalls | Applied least-privilege traffic rules and reviewed firewall state. |
-| M02 | Host hardening | Strengthened password policy, endpoint protection, and exposed-service controls. |
-| M03 | Log data | Configured rotation, forwarding, and analysis workflows. |
-| M04 | Threat intelligence | Researched education-sector threats, TTPs, and indicators. |
-| M05 | Network enumeration | Identified authorized network services and documented exposure. |
-| M06 | Packet analysis | Interpreted TCP sessions and packet-capture evidence. |
-| M07 | Web and vulnerability scanning | Assessed web and host findings, CVSS, and remediation priorities. |
-| M08 | Quantitative risk assessment | Applied ALE, SLE, ARO, and cost-justification concepts. |
-| M11 | Incident response | Collected evidence and planned response to a credential-access incident. |
-| M12 | Bash log analysis | Used scripting concepts to identify abnormal web-log activity. |
-| M13 | Containment, eradication, recovery | Built recovery approaches for multiple incident scenarios. |
-| M14 | Incident severity and reporting | Classified an incident, communicated impact, and updated the IR report. |
-| M15 | Digital forensic analysis | Recovered artifacts and analyzed disk-image evidence. |
+| M01 | [ACLs and host-based firewalls](labs/01-acls-firewalls.md) | Applied least-privilege traffic rules and reviewed firewall state. |
+| M02 | [Host hardening](labs/02-host-hardening.md) | Strengthened password policy, endpoint protection, and exposed-service controls. |
+| M03 | [Log data](labs/03-log-data.md) | Configured rotation, forwarding, and analysis workflows. |
+| M04 | [Threat intelligence](labs/04-threat-intelligence.md) | Researched education-sector threats, TTPs, and indicators. |
+| M05 | [Network enumeration](labs/05-network-enumeration.md) | Identified authorized network services and documented exposure. |
+| M06 | [Packet analysis](labs/06-packet-analysis.md) | Interpreted TCP sessions and packet-capture evidence. |
+| M07 | [Web and vulnerability scanning](labs/07-vulnerability-scanning.md) | Assessed web and host findings, CVSS, and remediation priorities. |
+| M08 | [Quantitative risk assessment](labs/08-risk-assessment.md) | Applied ALE, SLE, ARO, and cost-justification concepts. |
+| M11 | [Incident response](labs/11-incident-response.md) | Collected evidence and planned response to a credential-access incident. |
+| M12 | [Bash log analysis](labs/12-bash-log-analysis.md) | Used scripting concepts to identify abnormal web-log activity. |
+| M13 | [Containment, eradication, recovery](labs/13-containment-recovery.md) | Built recovery approaches for multiple incident scenarios. |
+| M14 | [Incident severity and reporting](labs/14-incident-reporting.md) | Classified an incident, communicated impact, and updated the IR report. |
+| M15 | [Digital forensic analysis](labs/15-digital-forensics.md) | Recovered artifacts and analyzed disk-image evidence. |
 
 ## High-Level Analyst Workflow
 
