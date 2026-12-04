@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+*.pcap
+*.cap
+*.evtx
+*.mem
+*.img
+*.raw
+*.dmp
+*.key
+*.pem
+*.env
+private-source-documents/
